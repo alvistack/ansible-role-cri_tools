@@ -1,6 +1,6 @@
 ---
 
-# Copyright 2026 Wong Hoi Sing Edison <hswong3i@pantarei-design.com>
+# Copyright 2027 Wong Hoi Sing Edison <hswong3i@pantarei-design.com>
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -16,6 +16,7 @@
 
 _crictl_version: "{{ __crictl_version[kube_release] }}"
 __crictl_version:
+  "1.38": 1.38.0
   "1.37": 1.37.0
   "1.36": 1.36.0
   "1.35": 1.35.0
